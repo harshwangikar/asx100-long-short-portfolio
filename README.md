@@ -50,4 +50,4 @@ The stock selection workbook and data were supplied by UTS for the subject, so t
 
 ## Author
 
-Harsh Wangikar · [LinkedIn](https://linkedin.com/in/harshwangikar) · [Portfolio](https://harshwangikar.github.io)
+Harsh Wangikar · [LinkedIn](https://linkedin.com/in/harshwangikar) · [Portfolio](https://harshwangikar.com)
